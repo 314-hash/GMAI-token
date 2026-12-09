@@ -1,6 +1,6 @@
 # PinetSwap & Sidra DEX Token Verification Package — GameMind AI ($GMAI)
 
-> **Status:** Ready to Submit (Note: push `public/gmai-logo-256.png` to `main` on `314-hash/GMAI-token` so the raw GitHub logo URL returns HTTP 200 before sending!)
+> **Status:** Ready to Submit (Logo hosted on Pinata IPFS and verified HTTP 200)
 
 ---
 
@@ -32,7 +32,7 @@ PinetSwap (`https://pinetswap.app`) manages verified token listings via its inte
 | **Secondary Pool (0.30% V3)** | `0x37fDD5227CfE29ffB5Ab1Df9348D545AE0e607E5` (`10.85 WSDA` + `24,799.12 GMAI` \| `898` swaps) |
 | **Tertiary Pool (0.05% V3)** | `0xC64A0cB74253eDF1a6ac33438E91408F0A9143a3` (`0.32 WSDA` + `421.44 GMAI` \| `131` swaps) |
 | **Official GitHub Repo** | https://github.com/314-hash/GMAI-token |
-| **Logo (256x256 Transparent PNG)** | https://raw.githubusercontent.com/314-hash/GMAI-token/main/public/gmai-logo-256.png |
+| **Logo (IPFS PNG)** | https://amethyst-general-silkworm-428.mypinata.cloud/ipfs/bafybeibefdir6zxlyw7ryksxpfvmqey5mlfqizsycheis53xckrqj4zrdu |
 
 ---
 
@@ -58,7 +58,7 @@ Active PinetSwap / Sidra V3 Liquidity Pools:
 
 Project Metadata:
 - Description: GameMind AI ($GMAI) is an AI x Gaming x Blockchain ecosystem token built on Sidra Chain with active deep V3 liquidity and automated market infrastructure.
-- Logo (256x256 transparent PNG): https://raw.githubusercontent.com/314-hash/GMAI-token/main/public/gmai-logo-256.png
+- Logo (IPFS PNG): https://amethyst-general-silkworm-428.mypinata.cloud/ipfs/bafybeibefdir6zxlyw7ryksxpfvmqey5mlfqizsycheis53xckrqj4zrdu
 - GitHub Repository: https://github.com/314-hash/GMAI-token
 - Website: <ADD YOUR HTTPS WEBSITE URL IF APPLICABLE>
 - X (Twitter): <ADD YOUR HTTPS X/TWITTER URL IF APPLICABLE>
